@@ -1,0 +1,8 @@
+out/
+commits*.txt
+prs-*.jsonl
+year/*.jsonl
+year/*.log
+year/*.out
+data.json
+__pycache__/
